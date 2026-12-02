@@ -1,0 +1,6 @@
+{
+  "name": "Kol Sana — Birthday Celebration",
+  "description": "An interactive birthday tribute and keepsake website with background music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
